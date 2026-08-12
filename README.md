@@ -57,7 +57,6 @@ SerenityAI/
 ├── .env.local
 └── ...
 
-The complete project structure is not included in the files provided with this repository description, so the remaining src files are represented generically.
 
 🚀 Getting Started
 Prerequisites
@@ -70,10 +69,9 @@ A Google Gemini API key
 The original project instructions specify Node.js as a prerequisite.
 
 1. Clone the repository
-git clone https://github.com/YOUR-USERNAME/SerenityAI.git
+git clone https://github.com/rahul-gupta1108/serenityAI
 cd SerenityAI
 
-Replace YOUR-USERNAME with your GitHub username.
 
 2. Install dependencies
 
@@ -211,6 +209,5 @@ If you find SerenityAI interesting or useful, consider giving the repository a �
 
 Contributions, suggestions, and improvements are welcome.
 
-📄 License
 
-Add your preferred open-source license here, such as the MIT License, if you intend to release the project under an open-source license.
+
