@@ -1,0 +1,6 @@
+{
+  "name": "SerenityAI",
+  "description": "Your digital sanctuary for mental well-being, featuring AI-guided counseling, personalized dashboards, structured breathing exercises, and a wellness resource library.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
